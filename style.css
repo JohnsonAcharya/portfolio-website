@@ -94,6 +94,7 @@ a:hover {
     z-index: 1;
     top: 0;
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-between;
     align-items: center;
     gap: 0.25rem 1.5rem;
@@ -479,6 +480,10 @@ main > section {
 }
 
 @media (max-width: 52rem) {
+    html {
+        scroll-padding-top: 7rem;
+    }
+
     .hero,
     .project-layout {
         grid-template-columns: minmax(0, 1fr);
@@ -505,10 +510,6 @@ main > section {
 }
 
 @media (max-width: 36rem) {
-    html {
-        scroll-padding-top: 7rem;
-    }
-
     .site-header {
         flex-direction: column;
         align-items: flex-start;
