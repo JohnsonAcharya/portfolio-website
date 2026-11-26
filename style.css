@@ -165,8 +165,139 @@ footer {
     margin-block-start: 1.25rem;
 }
 
+.work-section {
+    width: 100%;
+    --project-width: min(var(--content-width), calc(100% - 2 * var(--gutter)));
+    --project-padding: clamp(1.25rem, 4vw, 3.5rem);
+}
+
+.work-section > h2,
+.project-featured .project-layout,
+.project-retail {
+    width: var(--project-width);
+    margin-inline: auto;
+}
+
+.work-section > h2 {
+    margin-block-end: clamp(1.25rem, 3vw, 2.5rem);
+}
+
+.project-layout {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    gap: clamp(1.5rem, 5vw, 5rem);
+    padding-block: var(--project-padding);
+}
+
+.project-featured {
+    background: var(--navy);
+    color: var(--surface);
+    --project-detail: #c7d9ef;
+    --project-link: #c3deff;
+}
+
+.project-retail {
+    margin-block-start: clamp(1.25rem, 4vw, 3rem);
+    padding-inline: var(--project-padding);
+    border: 1px solid var(--line);
+    border-radius: 1rem;
+    background: var(--surface);
+}
+
+.project-copy {
+    max-width: 59ch;
+}
+
+.project-copy h3 {
+    margin-block: 0.75rem;
+    font-size: clamp(1.75rem, 4vw, 3.25rem);
+    letter-spacing: -0.04em;
+}
+
+.project-copy > p {
+    color: var(--project-detail, var(--muted));
+}
+
+.project-copy .project-summary {
+    color: inherit;
+    font-size: clamp(1.05rem, 2vw, 1.25rem);
+    font-weight: 650;
+}
+
+.project-copy .project-status {
+    display: inline-block;
+    padding: 0.3rem 0.65rem;
+    border: 1px solid currentColor;
+    border-radius: 2rem;
+    color: var(--project-link, var(--accent));
+    font: 0.875rem/1.4 var(--mono);
+}
+
+.project .tags,
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem 1rem;
+    margin: 1.25rem 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.project .tags li {
+    padding: 0.3rem 0.65rem;
+    border-radius: 0.35rem;
+    background: #233f62;
+    color: var(--surface);
+    font: 0.875rem/1.4 var(--mono);
+}
+
+.project-links a {
+    color: var(--project-link, var(--accent));
+    font-weight: 650;
+}
+
+.project-links a:hover {
+    text-decoration-thickness: 0.13em;
+}
+
+.project-preview {
+    margin: 0;
+    padding: clamp(1rem, 3vw, 2rem);
+    border-radius: 1rem;
+    background: var(--preview);
+    color: var(--ink);
+}
+
+.preview-title {
+    margin-block-end: 1rem;
+    color: var(--muted);
+    font: 0.875rem/1.5 var(--mono);
+}
+
+.project-preview :is(ol, ul) {
+    margin: 0;
+    padding-inline-start: 1.5rem;
+}
+
+.project-preview li::marker {
+    color: var(--accent);
+    font-weight: 700;
+}
+
+.workflow-preview li {
+    padding: 0.6rem 0.85rem;
+    border-radius: 0.45rem;
+    background: var(--surface);
+}
+
+.project-preview li + li {
+    margin-block-start: 0.6rem;
+}
+
 @media (max-width: 52rem) {
-    .hero {
+    .hero,
+    .project-layout {
         grid-template-columns: minmax(0, 1fr);
         gap: 1.5rem;
     }

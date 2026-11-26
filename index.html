@@ -35,52 +35,55 @@
         </section>
 
         <section class="work-section" id="work" aria-labelledby="work-title">
-            <p class="eyebrow">Selected Work</p>
-            <h2 id="work-title">Data products built for clarity and review.</h2>
+            <h2 id="work-title">Selected Work</h2>
 
             <article class="project project-featured">
-                <div class="project-copy">
-                    <p class="project-status">In progress</p>
-                    <h3>Synthetic Clinical Data Pipeline</h3>
-                    <p class="project-summary">From simulated study records to reviewable datasets and safety reports.</p>
-                    <p>I built a reproducible R pipeline that produces SDTM- and ADaM-style datasets, safety summaries, and quality-control reports. A local Shiny app and Quarto report let reviewers inspect the outputs. The project uses fully synthetic data for educational purposes.</p>
-                    <ul class="tags" aria-label="Technologies used">
-                        <li>R</li>
-                        <li>Shiny</li>
-                        <li>Quarto</li>
-                    </ul>
-                    <a class="text-link" href="https://github.com/JohnsonAcharya/synthetic-clinical-data-pipeline">View on GitHub</a>
-                </div>
-                <div class="project-preview workflow-preview" aria-label="Clinical data pipeline preview">
-                    <p class="preview-title">ABC101 · Pipeline overview</p>
-                    <ol>
-                        <li>Synthetic study records</li>
-                        <li>SDTM- and ADaM-style datasets</li>
-                        <li>Safety summaries and quality checks</li>
-                        <li>Shiny explorer and Quarto report</li>
-                    </ol>
+                <div class="project-layout">
+                    <div class="project-copy">
+                        <p class="project-status">In progress</p>
+                        <h3>Synthetic Clinical Data Pipeline</h3>
+                        <p class="project-summary">From simulated study records to reviewable datasets and safety reports.</p>
+                        <p>I built a reproducible R pipeline that produces SDTM- and ADaM-style datasets, safety summaries, and quality-control reports. A local Shiny app and Quarto report let reviewers inspect the outputs. The project uses fully synthetic data for educational purposes.</p>
+                        <ul class="tags" aria-label="Technologies used">
+                            <li>R</li>
+                            <li>Shiny</li>
+                            <li>Quarto</li>
+                        </ul>
+                        <div class="project-links">
+                            <a class="text-link" href="https://github.com/JohnsonAcharya/synthetic-clinical-data-pipeline" aria-label="View on GitHub: Synthetic Clinical Data Pipeline">View on GitHub</a>
+                        </div>
+                    </div>
+                    <figure class="project-preview workflow-preview">
+                        <figcaption class="preview-title">ABC101 · Pipeline overview</figcaption>
+                        <ol>
+                            <li>Synthetic study records</li>
+                            <li>SDTM- and ADaM-style datasets</li>
+                            <li>Safety summaries and quality checks</li>
+                            <li>Shiny explorer and Quarto report</li>
+                        </ol>
+                    </figure>
                 </div>
             </article>
 
-            <article class="project project-retail">
+            <article class="project project-retail project-layout">
                 <div class="project-copy">
                     <p class="project-status">In progress</p>
                     <h3>Online Retail Analysis</h3>
                     <p class="project-summary">Preparing 541,909 retail line items for exploratory analysis.</p>
                     <p>I documented how to handle returns, cancellations, missing customer IDs, zero prices, and possible duplicates. Negative quantities can represent returns, so I keep them available for returns analysis and separate them from sales-only analysis.</p>
                     <div class="project-links">
-                        <a class="text-link" href="https://github.com/JohnsonAcharya/online-retail-analysis">View on GitHub</a>
+                        <a class="text-link" href="https://github.com/JohnsonAcharya/online-retail-analysis" aria-label="View on GitHub: Online Retail Analysis">View on GitHub</a>
                         <a class="text-link" href="https://github.com/JohnsonAcharya/online-retail-analysis/blob/main/docs/data_cleaning_notes.md">Read cleaning notes</a>
                     </div>
                 </div>
-                <div class="project-preview cleaning-preview" aria-label="Retail data cleaning decisions preview">
-                    <p class="preview-title">Online Retail · Cleaning decisions</p>
+                <figure class="project-preview cleaning-preview">
+                    <figcaption class="preview-title">Online Retail · Cleaning decisions</figcaption>
                     <ul>
                         <li>Retain negative quantities for returns analysis.</li>
                         <li>Keep cancelled invoices in the source data and exclude them from sales-only analysis.</li>
                         <li>Investigate zero unit prices before excluding them.</li>
                     </ul>
-                </div>
+                </figure>
             </article>
         </section>
 
