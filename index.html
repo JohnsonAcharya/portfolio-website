@@ -2,95 +2,139 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
+    <meta name="description" content="Portfolio of Johnson Acharya, an R and Shiny Software Engineer building data applications, pipelines, and reporting tools.">
+    <title>Johnson Acharya | R / Shiny Software Engineer</title>
+    <link rel="icon" href="images/logo.png" type="image/png">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div id="header">
-      <div class="container">
-        <nav>
-            <img src="images/logo.png" class="logo">
+    <header class="site-header">
+        <a class="site-name" href="#top">Johnson Acharya</a>
+        <nav aria-label="Primary navigation">
             <ul>
-                <li><a href="#">Home</a></li>
-                <li><a href="#">About</a></li>
-                <li><a href="#">Service</a></li>
-                <li><a href="#">Portfolio</a></li>
-                <li><a href="#">Contact</a></li>
+                <li><a href="#work">Work</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
-        <div class="header-text">
-            <p>Software Engineer</p>
-            <h1>Hello, I'm <span>Johnson</span><br> SSE from Mumbai India</h1>
-        </div>
-    </div>
-</div>
-<!-- ----------About-------- -->
-<div id="about">
-    <div class="container">
-        <div class="row">
-            <div class="about-col-1">
-                <img src="images/User.jpg">
+    </header>
+
+    <main id="top">
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-heading">
+                <p class="eyebrow">R / Shiny Software Engineer</p>
+                <h1 id="hero-title">I build data applications with R and Shiny.</h1>
             </div>
-            <div class="about-col-2">
-                <h1 class="sub-title">About Me</h1>
-                <p>lor ipsum dolor sit amet consectetur adipisicing elit. 
-                    Sit dolorum fugiat veniam suscipit ad veritatis libero. 
-                    Sed repellat fugit cupiditate mollitia ullam minima soluta 
-                    eius voluptas quam hic, quisquam aliquam.lorem</p>
-                    
-                    <div class="tab-titles">
-                        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
-                        <p class="tab-links" onclick="opentab('experience')">Experience</p>
-                        <p class="tab-links" onclick="opentab('education')">Education</p>
-                    </div>
-                    <div class="tab-contents active-tab" id="skills">
-                        <ul>
-                            <li><span>UI/UX</span><br>Designing Web/App interfaces</li>
-                            <li><span>Web Development</span><br>Designing Web/App interfaces</li>
-                            <li><span>App Development</span><br>Building R shiny Application</li>
-                        </ul>
-                    </div>
-                    <div class="tab-contents" id="experience">
-                        <ul>
-                            <li><span>2022 - Curent</span><br>Designing Web/App interfaces</li>
-                            <li><span>2019 - 2022</span><br>Designing Web/App interfaces</li>
-                            <li><span>2016 - 2019</span><br>Building R shiny Application</li>
-                        </ul>
-                    </div>
-                    <div class="tab-contents" id="education">
-                        <ul>
-                            <li><span>2011</span><br>Bachelor in Computer Application</li>
-                            <li><span>2015</span><br>Business Analytics in R</li>
-                            <li><span>2019t</span><br>Data Science</li>
-                        </ul>
-                    </div>
-
-                    </div>
+            <img class="hero-image" src="images/User.jpg" width="3888" height="5184" alt="White robotic figure representing Johnson Acharya">
+            <div class="hero-intro">
+                <p>Dashboards, data pipelines, and reporting tools for teams that need to make sense of complex data.</p>
+                <a class="button" href="#work">See my work</a>
             </div>
-        </div>
-    </div>
-</div>
-    
-<script>
+        </section>
 
-    var tablinks = document.getElementsByClassName("tab-links")
-    var tabcontents = document.getElementsByClassName("tab-contents")
+        <section class="work-section" id="work" aria-labelledby="work-title">
+            <p class="eyebrow">Selected Work</p>
+            <h2 id="work-title">Data products built for clarity and review.</h2>
 
-    function opentab(tabname){
-        for(tablink of tablinks) {
-            tablink.classList.remove("active-link");
-        }
-        for(tabcontent of tabcontents) {
-            tabcontent.classList.remove("active-tab");
-        }
-        event.currentTarget.classList.add("active-link"); 
-        document.getElementById(tabname).classList.add("active-tab")
-    }
+            <article class="project project-featured">
+                <div class="project-copy">
+                    <p class="project-status">In progress</p>
+                    <h3>Synthetic Clinical Data Pipeline</h3>
+                    <p class="project-summary">From simulated study records to reviewable datasets and safety reports.</p>
+                    <p>I built a reproducible R pipeline that produces SDTM- and ADaM-style datasets, safety summaries, and quality-control reports. A local Shiny app and Quarto report let reviewers inspect the outputs. The project uses fully synthetic data for educational purposes.</p>
+                    <ul class="tags" aria-label="Technologies used">
+                        <li>R</li>
+                        <li>Shiny</li>
+                        <li>Quarto</li>
+                    </ul>
+                    <a class="text-link" href="https://github.com/JohnsonAcharya/synthetic-clinical-data-pipeline">View on GitHub</a>
+                </div>
+                <div class="project-preview workflow-preview" aria-label="Clinical data pipeline preview">
+                    <p class="preview-title">ABC101 · Pipeline overview</p>
+                    <ol>
+                        <li>Synthetic study records</li>
+                        <li>SDTM- and ADaM-style datasets</li>
+                        <li>Safety summaries and quality checks</li>
+                        <li>Shiny explorer and Quarto report</li>
+                    </ol>
+                </div>
+            </article>
 
+            <article class="project project-retail">
+                <div class="project-copy">
+                    <p class="project-status">In progress</p>
+                    <h3>Online Retail Analysis</h3>
+                    <p class="project-summary">Preparing 541,909 retail line items for exploratory analysis.</p>
+                    <p>I documented how to handle returns, cancellations, missing customer IDs, zero prices, and possible duplicates. Negative quantities can represent returns, so I keep them available for returns analysis and separate them from sales-only analysis.</p>
+                    <div class="project-links">
+                        <a class="text-link" href="https://github.com/JohnsonAcharya/online-retail-analysis">View on GitHub</a>
+                        <a class="text-link" href="https://github.com/JohnsonAcharya/online-retail-analysis/blob/main/docs/data_cleaning_notes.md">Read cleaning notes</a>
+                    </div>
+                </div>
+                <div class="project-preview cleaning-preview" aria-label="Retail data cleaning decisions preview">
+                    <p class="preview-title">Online Retail · Cleaning decisions</p>
+                    <ul>
+                        <li>Retain negative quantities for returns analysis.</li>
+                        <li>Keep cancelled invoices in the source data and exclude them from sales-only analysis.</li>
+                        <li>Investigate zero unit prices before excluding them.</li>
+                    </ul>
+                </div>
+            </article>
+        </section>
 
-</script>
+        <section class="about-section" id="about" aria-labelledby="about-title">
+            <div class="about-copy">
+                <p class="eyebrow">About</p>
+                <h2 id="about-title">Software engineering meets data analytics.</h2>
+                <p>I’m Johnson Acharya, an R and Shiny Software Engineer based in India. I build and maintain data-driven applications, analytical dashboards, and reporting workflows for consulting and enterprise teams.</p>
+                <p>I work across data transformation, reactive development, and visualization. I collaborate with business stakeholders, analysts, and engineers to turn requirements into maintainable tools.</p>
+            </div>
+            <div class="experience" aria-label="Experience and education">
+                <div class="metric">
+                    <strong>13+</strong>
+                    <span>years of total professional experience</span>
+                </div>
+                <div class="metric">
+                    <strong>7+</strong>
+                    <span>years specializing in R and Shiny</span>
+                </div>
+                <div class="education">
+                    <p class="eyebrow">Education</p>
+                    <p>Bachelor of Computer Applications (BCA)</p>
+                </div>
+            </div>
+        </section>
 
+        <section class="skills-section" id="skills" aria-labelledby="skills-title">
+            <p class="eyebrow">Technical Toolkit</p>
+            <h2 id="skills-title">Tools I use to turn data into useful products.</h2>
+            <div class="skill-groups">
+                <article><h3>Programming</h3><p>R, SQL, tidyverse, dplyr, tidyr, data.table</p></article>
+                <article><h3>Shiny</h3><p>Shiny, shinyDashboard, reactive programming, UI development</p></article>
+                <article><h3>Analytics</h3><p>Data cleaning, transformation, reporting, automation</p></article>
+                <article><h3>Visualization</h3><p>ggplot2, R Markdown, Quarto, Tableau, Power BI</p></article>
+                <article><h3>Workflow</h3><p>Git, version control, Excel, Power Query</p></article>
+            </div>
+        </section>
+
+        <section class="contact-section" id="contact" aria-labelledby="contact-title">
+            <p class="eyebrow">Contact</p>
+            <h2 id="contact-title">Let’s build useful data tools.</h2>
+            <p>I’m open to employment opportunities.</p>
+            <a class="button" href="https://github.com/JohnsonAcharya">View my GitHub profile</a>
+            <ul class="contact-list">
+                <li>Email <span>Coming soon</span></li>
+                <li>LinkedIn <span>Coming soon</span></li>
+                <li>Résumé <span>Coming soon</span></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Johnson Acharya</p>
+        <a href="#top">Back to top</a>
+    </footer>
 </body>
 </html>
