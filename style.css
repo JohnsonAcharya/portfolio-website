@@ -127,8 +127,7 @@ a:hover {
     list-style: none;
 }
 
-main > section,
-footer {
+main > section {
     width: min(var(--content-width), calc(100% - 2 * var(--gutter)));
     margin-inline: auto;
     padding-block: var(--section-space);
@@ -384,6 +383,101 @@ footer {
     color: var(--muted);
 }
 
+.contact-section,
+.site-footer {
+    --closing-detail: #c7d9ef;
+    --closing-link: #c3deff;
+    --closing-line: #466180;
+    background: var(--navy);
+    color: var(--surface);
+}
+
+.contact-section {
+    width: 100%;
+}
+
+.contact-layout,
+.footer-layout {
+    width: min(var(--content-width), calc(100% - 2 * var(--gutter)));
+    margin-inline: auto;
+}
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+    align-items: end;
+    gap: clamp(2rem, 7vw, 7rem);
+}
+
+.contact-copy .eyebrow {
+    color: var(--closing-link);
+}
+
+.contact-copy h2 {
+    max-width: 16ch;
+    font-size: clamp(2.25rem, 5vw, 4.5rem);
+}
+
+.contact-copy h2 + p {
+    margin-block-start: 1rem;
+    color: var(--closing-detail);
+    font-size: clamp(1rem, 2vw, 1.25rem);
+}
+
+.contact-copy .button {
+    margin-block-start: 1.5rem;
+    background: var(--preview);
+    color: var(--navy);
+}
+
+.contact-copy .button:hover {
+    background: var(--surface);
+    text-decoration: underline;
+}
+
+.contact-list {
+    margin: 0;
+    padding: 0;
+    border-block-start: 1px solid var(--closing-line);
+    list-style: none;
+}
+
+.contact-list li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.25rem 1rem;
+    padding-block: 0.85rem;
+    border-block-end: 1px solid var(--closing-line);
+}
+
+.contact-list span {
+    color: var(--closing-detail);
+    font: 0.875rem/1.5 var(--mono);
+}
+
+.footer-layout {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.25rem 1rem;
+    padding-block: 1rem;
+    border-block-start: 1px solid var(--closing-line);
+    color: var(--closing-detail);
+}
+
+.footer-layout a {
+    display: inline-block;
+    padding-block: 0.35rem;
+    color: var(--closing-link);
+}
+
+.footer-layout a:hover {
+    color: var(--surface);
+}
+
 @media (max-width: 52rem) {
     .hero,
     .project-layout {
@@ -404,7 +498,8 @@ footer {
         justify-self: start;
     }
 
-    .about-section {
+    .about-section,
+    .contact-layout {
         grid-template-columns: minmax(0, 1fr);
     }
 }
